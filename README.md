@@ -1,51 +1,17 @@
-# 📚 Mini Biblioteca Online
+# Mini biblioteca
 
-Projeto acadêmico desenvolvido em grupo para uma disciplina da faculdade. O objetivo era criar um **site interativo** que integra páginas HTML, PHP e banco de dados.
+Projeto da faculdade feito em dupla em 2025.
 
-O tema escolhido foi uma **mini biblioteca**: os usuários podem navegar pelos livros disponíveis, ver o resumo (sinopse) de cada um.
+O site mostra resumos e sinopses de livros, para ajudar o leitor a decidir o que comprar.
 
-## ✨ Funcionalidades
+## Tecnologias
+HTML, PHP, banco de dados e XAMPP.
 
-- Página inicial com apresentação da biblioteca (`index.html`)
-- Catálogo de livros com capa e sinopse (`livros.html`)
-- Cadastro, listagem e edição de contatos, com dados salvos em banco de dados (`contato.html`, `lista_contatos.html`, `editar_contato.html`)
-- Página sobre a equipe (`equipe.html`)
+## O que fizemos
+Telas, código em PHP, banco de dados e testes.
 
-## 🛠️ Tecnologias
-
-- HTML e CSS
-- PHP
-- MySQL
-- XAMPP (servidor local: Apache + MySQL)
-
-## 🚀 Como executar
-
-1. Instale o [XAMPP](https://www.apachefriends.org/).
-2. Copie a pasta do projeto para `C:\xampp\htdocs\`.
-3. Abra o **XAMPP Control Panel** e inicie o **Apache** e o **MySQL**.
-4. Acesse `http://localhost/phpmyadmin` e crie um banco de dados chamado `projeto_academico` (o mesmo nome definido em `config.php`).
-5. Importe o arquivo `.sql` do projeto (se houver) na aba **Importar** do phpMyAdmin.
-6. O `config.php` já usa o padrão do XAMPP (usuário `root`, senha vazia). Só ajuste se o seu MySQL for diferente.
-7. Abra no navegador: `http://localhost/NOME_DA_PASTA/index.html`
-
-## 📁 Estrutura
-
-```
-├── index.html            # Página inicial
-├── livros.html           # Catálogo de livros
-├── equipe.html           # Equipe do projeto
-├── contato.html          # Formulário de contato
-├── lista_contatos.html   # Lista de contatos
-├── editar_contato.html   # Edição de contato
-├── contatos.php          # Lógica dos contatos (banco de dados)
-└── config.php            # Conexão com o banco de dados
-```
-
-## 👥 Equipe
-
-- Beatriz Nascimento
-- Pedro Henrique Rodrigues
-
-## 📄 Observação
-
-Projeto feito para fins educacionais.
+## Como rodar
+1. Coloque a pasta do projeto dentro de `htdocs`, no XAMPP.
+2. Ligue o Apache e o MySQL.
+3. Importe o banco de dados pelo phpMyAdmin.
+4. Acesse o projeto pelo `localhost` no navegador.
