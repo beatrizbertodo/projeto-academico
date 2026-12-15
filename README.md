@@ -1,6 +1,6 @@
 # Mini biblioteca
 
-Projeto da faculdade feito em dupla em 2025.
+Projeto da faculdade feito em grupo em 2025.
 
 O site mostra resumos e sinopses de livros, para ajudar o leitor a decidir o que comprar.
 
